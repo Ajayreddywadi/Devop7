@@ -3,7 +3,7 @@ pipeline{
   stages{
     stage('run python'){
       steps{
-        bat'python first.py'
+        bat'C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe first.py'
       }
     }
   }
